@@ -1,0 +1,17 @@
+.left-bottom {
+  width:320px;
+  padding: 1rem;
+  border: 2px solid rgba(128, 128, 128, 0.442);
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+    background-color: rgba(141, 193, 238, 0.163);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+
+}

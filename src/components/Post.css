@@ -1,0 +1,83 @@
+.post {
+  width:50rem;
+  border-radius: 1.3rem;
+  border: solid 1px rgb(144, 144, 144);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+   box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.6);
+}
+.post-top {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+}
+.post-top input {
+  border: solid 2px rgb(162, 162, 162);
+  width: 10rem;
+  padding: 1rem;
+  border-radius: 2rem;
+  flex:1;
+  
+}
+.btn{
+  width: 3rem;
+  height: 2rem;
+  border-radius: 30%; 
+  opacity: 0.7;  
+  color: #151518;
+  background-color: rgb(161, 188, 247);
+}
+.btn:hover{
+  opacity: 1.1;
+}
+.u {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: gray;
+  margin-top:1.9rem ;
+  margin-left: 0.7rem;
+}
+.post-bottom {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-around;
+}
+.post-bottom p {
+  padding: 0.5rem;
+  flex: 1;
+  text-align: center;
+  border-radius: 2rem;
+  transition: 0.2s linear;
+}
+.post-bottom p:hover {
+  background-color: rgb(221, 221, 221);
+}
+.Photo{
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+ 
+}
+.Video{
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+}
+.Event{
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+}
+.Post{
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+}
